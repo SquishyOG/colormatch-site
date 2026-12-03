@@ -169,6 +169,24 @@ details p { margin: 0 0 20px; max-width: 40em; }
 .short ul { margin: 10px 0 8px; }
 .short li { color: var(--text) !important; margin: 4px 0; }
 
+/* ---------- Press page ---------- */
+.sheet { margin: 0; border-top: 1px solid var(--line); }
+.sheet div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.sheet dt { color: var(--muted); font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding-top: 3px; }
+.sheet dd { margin: 0; color: var(--text); }
+.page main li { margin: 6px 0; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.shots img { display: block; width: 100%; border-radius: 16px; border: 2px solid #2b2850; background: #000; }
+.shots a:hover img, .marks a:hover img { border-color: var(--gold); }
+.marks { display: grid; grid-template-columns: 1fr 200px; gap: 14px; align-items: start; }
+.marks img { display: block; width: 100%; border-radius: 16px; border: 2px solid #2b2850; }
+@media (max-width: 700px) {
+  .sheet div { grid-template-columns: 1fr; gap: 2px; }
+  .shots { grid-template-columns: repeat(2, 1fr); }
+  .marks { grid-template-columns: 1fr; }
+  .marks .sq { max-width: 200px; }
+}
+
 .page footer { max-width: 820px; margin: 56px auto 0; padding: 28px 20px 64px; border-top: 1px solid var(--line); font-size: 17px; }
 .page footer p { margin: 0 0 8px; }
 
