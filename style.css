@@ -54,6 +54,10 @@ img { max-width: 100%; height: auto; }
   color: var(--gold); transform: skewX(-8deg); font-size: 16px;
 }
 .soon b { text-transform: uppercase; letter-spacing: 1px; margin-right: 6px; }
+/* Google's own badge (its picture has its own clear space round it, as Google's rules ask) */
+.stores { margin: 0 0 10px -12px; }
+.gplay { display: block; height: 84px; width: auto; }
+.stores a:hover .gplay { filter: brightness(1.1); }
 
 .ph {
   display: block; border-radius: 28px; border: 3px solid #2b2850; background: #000;
